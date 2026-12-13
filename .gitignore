@@ -1,0 +1,32 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Generated visualizations, videos, and snapshots
+outputs/
+demo_output/
+realsense_capture_output/
+realsense_capture_output_algo/
+
+# Large capture datasets, raw ROS bags, and archives
+data/realsense_capture/
+*.zip
+*.db3
+*.bag
+
+# OS / IDE metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
